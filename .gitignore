@@ -1,0 +1,17 @@
+# Dependency (Gak usah diupload, berat! Nanti install ulang pake npm i)
+node_modules/
+
+# Environment Variables (RAHASIA NEGARA! JANGAN DIUPLOAD)
+.env
+
+# Build Result (Hasil compile TypeScript, gak perlu diupload)
+dist/
+build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Mac System File (Sampah sistem Mac)
+.DS_Store
